@@ -114,6 +114,15 @@ export const projects: Project[] = [
     url: "https://equilibrionutricao.vercel.app/",
     conceptual: true,
   },
+  {
+    name: "C.A Davi Transportes",
+    type: "Transportes e guindastes munck",
+    result:
+      "Site institucional desenvolvido para apresentar os serviços, a frota e os trabalhos da empresa, facilitando pedidos de orçamento pelo WhatsApp.",
+    src: "/images/customers/CADAVITRANSPORTES.png",
+    url: "https://cadavimunck.com.br/",
+    conceptual: false,
+  },
 ];
 
 export const processSteps: ProcessStep[] = [
