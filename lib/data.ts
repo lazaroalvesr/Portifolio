@@ -115,12 +115,12 @@ export const projects: Project[] = [
     conceptual: true,
   },
   {
-    name: "C.A Davi Transportes",
-    type: "Transportes e guindastes munck",
+    name: "Roberta Cardoso",
+    type: "Advocacia Previdenciária",
     result:
-      "Site institucional desenvolvido para apresentar os serviços, a frota e os trabalhos da empresa, facilitando pedidos de orçamento pelo WhatsApp.",
-    src: "/images/customers/CADAVITRANSPORTES.png",
-    url: "https://cadavimunck.com.br/",
+      "Site institucional desenvolvido para fortalecer a presença digital da advogada, apresentar suas áreas de atuação e facilitar o contato com clientes, contando com um blog integrado ao WordPress para publicação de conteúdos jurídicos.",
+    src: "/images/customers/DraRoberta.png",
+    url: "https://www.robertacardoso.adv.br/",
     conceptual: false,
   },
 ];
